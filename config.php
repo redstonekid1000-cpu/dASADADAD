@@ -1,4 +1,4 @@
-DISCORD_TOKEN=DISCORD_TOKEN=your_new_token_here
+DISCORD_TOKEN=your_new_token_here
 DISCORD_CHANNEL_ID=1526641229561856251
 SITE_URL=https://dasadadad.onrender.com
 API_SECRET=1234
