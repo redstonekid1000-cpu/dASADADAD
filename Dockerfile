@@ -12,3 +12,5 @@ COPY . /var/www/html/
 
 # Set the correct working directory
 WORKDIR /var/www/html/
+
+RUN chmod 777 messages.json
