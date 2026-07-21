@@ -1,9 +1,6 @@
 <?php
-// ==== EDIT THIS ====
-// Shared secret between this site and your Python bot. Doesn't need to be
-// fancy since this isn't for public/secure use, just pick any string.
-define('API_SECRET', 'change-me');
-// ====================
+// Pull API_SECRET from Render Environment variables with '1234' as default fallback
+define('API_SECRET', getenv('API_SECRET') ?: ($_ENV['API_SECRET'] ?? '1234'));
 
 define('DATA_FILE', __DIR__ . '/messages.json');
 
