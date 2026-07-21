@@ -8,7 +8,7 @@ define('DB_PASS', 'your_mysql_password');      // your MySQL password
 
 // A secret shared ONLY between this site and your Python bot.
 // Make this a long random string. Do NOT reuse it anywhere else.
-define('API_SECRET', 'change-me-to-a-long-random-string');
+define('API_SECRET', '1234');
 // =====================
 
 function get_db() {
